@@ -1,0 +1,45 @@
+# -------------------------------------
+# STM32CubeIDE Project Ignore Rules
+# -------------------------------------
+
+# Build directories
+Debug/
+Release/
+build/
+
+# CubeIDE settings
+.settings/
+.metadata/
+
+# Compiled object files
+*.o
+*.d
+
+# Binaries and firmware files
+*.elf
+*.bin
+*.hex
+*.map
+
+# Backup files
+*~
+
+# Log files
+*.log
+
+# Misc
+Thumbs.db
+.DS_Store
+
+# Eclipse/CubeIDE auto-generated
+.project
+.cproject
+
+# IMPORTANT: We keep .project and .cproject for STM32CubeIDE imports.
+# So re-allow them here:
+!.project
+!.cproject
+
+# Allow launch files
+!*.launch
+
